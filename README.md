@@ -52,33 +52,7 @@ Visualization	Matplotlib
 Unsupervised Learning	MiniSom
 Supervised Learning	Keras / TensorFlow
 Preprocessing	Scikit-learn
-⚙️ Installation
-git clone https://github.com/your-username/AI_Powered_Fraud_Risk_Prediction_System.git
-cd AI_Powered_Fraud_Risk_Prediction_System
-pip install -r requirements.txt
 
-
-To run:
-
-jupyter notebook AI_Powered_Fraud_Risk_Prediction_System.ipynb
-
-📈 Example Output
-
-SOM distance map showing high-risk nodes
-
-List of suspicious customer IDs
-
-Fraud probability table ranked in descending order
-
-🧠 Future Improvements
-
-Integrate Autoencoders or Isolation Forest for advanced anomaly detection
-
-Build Streamlit dashboard for interactive fraud insights
-
-Deploy the model with Flask or FastAPI
-
-Real-time fraud scoring using live financial data
 
 🧑‍💻 Author
 
